@@ -1,0 +1,201 @@
+﻿Item_ID,Item_Name,Category,Stock,Min_Stock,Location,Lead_Time_Days,Supplier,Unit_Cost,Demand_Rate_per_Day,Last_Updated
+1000,Spark Plug 823,Spark Plug,26,50,WH-JKT-1,9,IndoSpare,94.79,19.52,8/13/2025
+1001,Filter 639,Filter,32,29,WH-BDG-3,10,IndoSpare,4.56,0.98,8/20/2025
+1002,Belt 839,Belt,48,29,WH-SBY-2,6,NusantaraAuto,84.08,14.7,8/31/2025
+1003,Belt 758,Belt,28,22,WH-SBY-2,10,IndoSpare,110.77,12.99,8/13/2025
+1004,Spark Plug 739,Spark Plug,38,23,WH-SBY-2,10,IndoSpare,64.0,3.19,8/27/2025
+1005,Coolant 185,Coolant,40,47,WH-BDG-3,13,GarudaParts,57.46,12.12,8/3/2025
+1006,Battery 549,Battery,58,37,WH-JKT-1,5,IndoSpare,136.87,10.12,8/4/2025
+1007,Belt 957,Belt,56,48,WH-JKT-1,9,MajuJaya,123.75,4.68,8/17/2025
+1008,Tires 585,Tires,39,31,WH-JKT-1,10,AstraParts,116.06,4.65,8/10/2025
+1009,Filter 202,Filter,40,57,WH-SBY-2,10,IndoSpare,111.87,17.33,8/7/2025
+1010,Spark Plug 942,Spark Plug,107,59,WH-JKT-1,7,IndoSpare,90.06,6.35,8/21/2025
+1011,Tires 502,Tires,34,52,WH-JKT-1,9,MajuJaya,37.08,15.91,8/7/2025
+1012,Brake 610,Brake,14,12,WH-BDG-3,10,MajuJaya,133.66,14.53,8/25/2025
+1013,Coolant 517,Coolant,75,11,WH-BDG-3,10,GarudaParts,6.95,15.41,8/28/2025
+1014,Tires 605,Tires,86,18,WH-SBY-2,4,GarudaParts,139.61,15.79,8/24/2025
+1015,Spark Plug 902,Spark Plug,54,27,WH-JKT-1,6,MajuJaya,33.83,13.83,8/7/2025
+1016,Battery 141,Battery,51,48,WH-JKT-1,14,AstraParts,59.93,10.66,8/15/2025
+1017,Brake 296,Brake,67,52,WH-JKT-1,2,GarudaParts,29.8,10.07,8/24/2025
+1018,Oil 696,Oil,47,11,WH-BDG-3,9,NusantaraAuto,124.42,2.57,8/24/2025
+1019,Filter 214,Filter,57,35,WH-BDG-3,6,AstraParts,90.41,7.48,8/24/2025
+1020,Filter 991,Filter,48,41,WH-SBY-2,11,IndoSpare,93.65,10.48,8/31/2025
+1021,Belt 386,Belt,48,35,WH-JKT-1,5,NusantaraAuto,99.87,4.23,8/4/2025
+1022,Filter 729,Filter,44,41,WH-BDG-3,7,IndoSpare,76.69,12.93,8/24/2025
+1023,Filter 619,Filter,50,16,WH-JKT-1,14,NusantaraAuto,103.07,6.75,8/9/2025
+1024,Coolant 915,Coolant,36,27,WH-JKT-1,8,AstraParts,47.01,15.06,8/13/2025
+1025,Oil 209,Oil,50,25,WH-JKT-1,11,AstraParts,115.32,11.6,8/11/2025
+1026,Battery 435,Battery,61,19,WH-JKT-1,12,NusantaraAuto,13.17,17.52,8/2/2025
+1027,Coolant 154,Coolant,44,42,WH-JKT-1,5,GarudaParts,46.78,11.13,8/23/2025
+1028,Spark Plug 706,Spark Plug,43,60,WH-BDG-3,5,GarudaParts,86.59,17.84,8/4/2025
+1029,Spark Plug 910,Spark Plug,59,55,WH-SBY-2,9,GarudaParts,123.53,11.08,8/15/2025
+1030,Spark Plug 611,Spark Plug,38,60,WH-SBY-2,8,NusantaraAuto,31.33,10.73,8/22/2025
+1031,Brake 131,Brake,51,35,WH-SBY-2,6,GarudaParts,126.53,7.65,8/12/2025
+1032,Tires 881,Tires,28,38,WH-BDG-3,9,AstraParts,137.94,1.69,8/5/2025
+1033,Brake 845,Brake,53,31,WH-BDG-3,13,MajuJaya,66.54,9.44,8/11/2025
+1034,Spark Plug 817,Spark Plug,46,43,WH-BDG-3,10,AstraParts,46.11,4.27,8/18/2025
+1035,Coolant 497,Coolant,34,22,WH-SBY-2,2,MajuJaya,106.0,13.64,8/31/2025
+1036,Spark Plug 123,Spark Plug,77,13,WH-BDG-3,3,IndoSpare,117.33,18.87,8/22/2025
+1037,Brake 940,Brake,27,33,WH-JKT-1,2,MajuJaya,9.9,2.13,8/8/2025
+1038,Brake 494,Brake,33,56,WH-SBY-2,6,MajuJaya,132.79,1.58,8/3/2025
+1039,Oil 100,Oil,46,22,WH-SBY-2,12,GarudaParts,115.46,12.8,8/23/2025
+1040,Filter 535,Filter,39,59,WH-SBY-2,13,MajuJaya,113.01,14.76,8/6/2025
+1041,Spark Plug 569,Spark Plug,17,47,WH-SBY-2,8,NusantaraAuto,60.98,11.59,8/8/2025
+1042,Tires 315,Tires,28,12,WH-BDG-3,7,GarudaParts,7.03,8.54,8/11/2025
+1043,Belt 724,Belt,59,14,WH-BDG-3,9,NusantaraAuto,55.75,4.95,8/1/2025
+1044,Spark Plug 340,Spark Plug,33,47,WH-BDG-3,2,IndoSpare,61.72,19.95,8/25/2025
+1045,Battery 543,Battery,55,20,WH-SBY-2,12,MajuJaya,83.63,12.07,8/27/2025
+1046,Brake 124,Brake,50,11,WH-SBY-2,5,MajuJaya,100.99,2.0,8/30/2025
+1047,Coolant 256,Coolant,20,37,WH-BDG-3,12,AstraParts,96.47,1.86,8/11/2025
+1048,Tires 581,Tires,132,10,WH-BDG-3,13,GarudaParts,66.25,19.98,8/10/2025
+1049,Spark Plug 488,Spark Plug,41,14,WH-BDG-3,11,IndoSpare,120.15,3.49,8/14/2025
+1050,Tires 288,Tires,25,49,WH-SBY-2,13,MajuJaya,23.74,7.31,8/1/2025
+1051,Coolant 764,Coolant,48,17,WH-JKT-1,4,GarudaParts,126.28,10.87,8/14/2025
+1052,Tires 931,Tires,27,56,WH-SBY-2,9,NusantaraAuto,114.99,8.55,8/27/2025
+1053,Filter 296,Filter,17,10,WH-BDG-3,13,MajuJaya,73.6,1.05,8/19/2025
+1054,Spark Plug 734,Spark Plug,177,31,WH-JKT-1,11,IndoSpare,56.65,13.22,8/21/2025
+1055,Oil 941,Oil,38,35,WH-JKT-1,10,AstraParts,11.37,4.22,8/12/2025
+1056,Filter 709,Filter,65,23,WH-SBY-2,8,NusantaraAuto,47.69,3.46,8/16/2025
+1057,Oil 727,Oil,48,45,WH-SBY-2,2,MajuJaya,13.67,19.74,8/8/2025
+1058,Belt 941,Belt,35,13,WH-BDG-3,11,GarudaParts,94.21,14.99,8/13/2025
+1059,Coolant 932,Coolant,94,30,WH-JKT-1,9,GarudaParts,101.3,7.95,8/29/2025
+1060,Spark Plug 771,Spark Plug,39,11,WH-BDG-3,8,AstraParts,105.41,10.77,8/16/2025
+1061,Oil 638,Oil,31,47,WH-BDG-3,10,NusantaraAuto,90.17,17.64,8/20/2025
+1062,Filter 885,Filter,75,37,WH-JKT-1,7,NusantaraAuto,3.83,9.68,8/7/2025
+1063,Battery 688,Battery,24,51,WH-BDG-3,6,IndoSpare,129.2,15.7,8/8/2025
+1064,Spark Plug 490,Spark Plug,41,50,WH-SBY-2,3,GarudaParts,141.51,9.4,8/2/2025
+1065,Battery 701,Battery,85,19,WH-BDG-3,6,AstraParts,124.44,5.56,8/9/2025
+1066,Coolant 710,Coolant,20,48,WH-BDG-3,10,IndoSpare,73.39,19.46,8/27/2025
+1067,Oil 330,Oil,46,45,WH-BDG-3,6,NusantaraAuto,9.36,15.19,8/29/2025
+1068,Spark Plug 985,Spark Plug,39,20,WH-BDG-3,3,AstraParts,143.2,7.95,8/29/2025
+1069,Oil 944,Oil,85,51,WH-BDG-3,11,GarudaParts,120.27,1.29,8/31/2025
+1070,Filter 378,Filter,49,29,WH-JKT-1,2,GarudaParts,77.45,18.28,8/11/2025
+1071,Oil 457,Oil,40,38,WH-SBY-2,7,AstraParts,133.2,5.86,8/1/2025
+1072,Tires 863,Tires,29,44,WH-BDG-3,14,IndoSpare,5.1,3.65,8/5/2025
+1073,Belt 724,Belt,32,34,WH-JKT-1,8,AstraParts,100.99,7.26,8/19/2025
+1074,Coolant 792,Coolant,63,27,WH-JKT-1,10,NusantaraAuto,67.01,2.93,8/30/2025
+1075,Spark Plug 133,Spark Plug,39,42,WH-BDG-3,9,GarudaParts,132.15,3.87,8/9/2025
+1076,Oil 788,Oil,64,56,WH-BDG-3,13,IndoSpare,39.55,2.36,8/10/2025
+1077,Coolant 824,Coolant,25,42,WH-SBY-2,8,AstraParts,114.22,10.26,8/12/2025
+1078,Belt 174,Belt,34,44,WH-JKT-1,2,NusantaraAuto,17.89,3.86,8/28/2025
+1079,Spark Plug 876,Spark Plug,13,47,WH-SBY-2,5,AstraParts,38.66,13.34,8/8/2025
+1080,Oil 161,Oil,35,28,WH-SBY-2,5,NusantaraAuto,77.6,1.66,8/15/2025
+1081,Spark Plug 569,Spark Plug,100,27,WH-BDG-3,6,IndoSpare,135.67,11.51,8/22/2025
+1082,Belt 294,Belt,49,48,WH-SBY-2,12,GarudaParts,15.25,5.57,8/19/2025
+1083,Coolant 191,Coolant,46,28,WH-SBY-2,2,AstraParts,97.35,7.95,8/28/2025
+1084,Filter 416,Filter,74,11,WH-SBY-2,13,IndoSpare,33.29,1.44,8/1/2025
+1085,Tires 791,Tires,30,26,WH-BDG-3,4,AstraParts,123.59,4.53,8/30/2025
+1086,Tires 836,Tires,55,41,WH-SBY-2,4,NusantaraAuto,32.37,7.5,8/16/2025
+1087,Oil 308,Oil,68,44,WH-BDG-3,10,NusantaraAuto,145.19,4.39,8/14/2025
+1088,Spark Plug 427,Spark Plug,39,10,WH-SBY-2,6,MajuJaya,122.28,19.37,8/27/2025
+1089,Belt 793,Belt,57,60,WH-BDG-3,14,AstraParts,80.83,16.73,8/7/2025
+1090,Battery 830,Battery,14,60,WH-SBY-2,3,NusantaraAuto,131.55,11.57,8/30/2025
+1091,Tires 753,Tires,90,30,WH-SBY-2,9,MajuJaya,106.66,8.86,8/23/2025
+1092,Coolant 611,Coolant,25,25,WH-JKT-1,6,NusantaraAuto,74.16,12.65,8/29/2025
+1093,Belt 863,Belt,114,47,WH-BDG-3,11,AstraParts,138.14,14.44,8/7/2025
+1094,Belt 874,Belt,59,52,WH-SBY-2,14,MajuJaya,16.56,17.95,8/9/2025
+1095,Spark Plug 715,Spark Plug,64,29,WH-SBY-2,2,GarudaParts,141.9,18.08,8/5/2025
+1096,Battery 125,Battery,48,12,WH-SBY-2,2,AstraParts,62.13,9.7,8/15/2025
+1097,Tires 139,Tires,26,19,WH-JKT-1,8,GarudaParts,111.03,9.47,8/24/2025
+1098,Battery 360,Battery,31,60,WH-JKT-1,6,AstraParts,15.69,3.23,8/18/2025
+1099,Battery 279,Battery,28,50,WH-SBY-2,9,NusantaraAuto,23.42,15.44,8/7/2025
+1100,Filter 841,Filter,62,58,WH-SBY-2,5,AstraParts,49.01,5.81,8/12/2025
+1101,Belt 726,Belt,21,27,WH-JKT-1,10,NusantaraAuto,62.53,12.26,8/22/2025
+1102,Oil 271,Oil,101,16,WH-JKT-1,3,IndoSpare,90.75,7.1,8/31/2025
+1103,Spark Plug 749,Spark Plug,37,13,WH-BDG-3,4,IndoSpare,67.19,14.17,8/28/2025
+1104,Belt 681,Belt,67,31,WH-BDG-3,9,MajuJaya,135.94,5.88,8/29/2025
+1105,Spark Plug 888,Spark Plug,41,29,WH-JKT-1,8,NusantaraAuto,46.56,6.72,8/13/2025
+1106,Battery 561,Battery,54,50,WH-SBY-2,8,GarudaParts,73.05,7.54,8/25/2025
+1107,Tires 747,Tires,55,16,WH-BDG-3,10,MajuJaya,139.94,8.57,8/19/2025
+1108,Tires 563,Tires,8,14,WH-SBY-2,4,AstraParts,24.07,3.72,8/24/2025
+1109,Tires 178,Tires,65,26,WH-SBY-2,9,AstraParts,64.93,7.22,8/7/2025
+1110,Coolant 230,Coolant,40,16,WH-SBY-2,11,AstraParts,149.0,4.86,8/12/2025
+1111,Oil 167,Oil,46,50,WH-BDG-3,4,MajuJaya,128.87,18.21,8/10/2025
+1112,Coolant 317,Coolant,67,48,WH-JKT-1,10,AstraParts,141.43,18.94,8/27/2025
+1113,Coolant 244,Coolant,45,41,WH-JKT-1,8,AstraParts,142.95,11.2,8/4/2025
+1114,Oil 846,Oil,40,45,WH-JKT-1,2,GarudaParts,20.88,15.33,8/8/2025
+1115,Battery 617,Battery,111,13,WH-SBY-2,6,MajuJaya,106.59,11.46,8/8/2025
+1116,Spark Plug 662,Spark Plug,30,37,WH-JKT-1,6,MajuJaya,69.84,15.91,8/3/2025
+1117,Filter 361,Filter,44,34,WH-SBY-2,10,MajuJaya,147.45,10.47,8/24/2025
+1118,Battery 503,Battery,58,56,WH-BDG-3,9,GarudaParts,79.61,18.84,8/7/2025
+1119,Filter 381,Filter,47,36,WH-BDG-3,6,AstraParts,53.69,19.75,8/18/2025
+1120,Coolant 683,Coolant,59,57,WH-JKT-1,4,GarudaParts,121.94,3.43,8/10/2025
+1121,Belt 841,Belt,35,35,WH-SBY-2,2,AstraParts,70.57,9.17,8/2/2025
+1122,Tires 900,Tires,55,42,WH-BDG-3,8,NusantaraAuto,127.44,11.17,8/16/2025
+1123,Brake 359,Brake,86,48,WH-BDG-3,2,AstraParts,59.14,17.58,8/7/2025
+1124,Battery 991,Battery,55,49,WH-SBY-2,8,GarudaParts,87.98,7.82,8/7/2025
+1125,Coolant 836,Coolant,51,51,WH-BDG-3,14,MajuJaya,59.27,15.11,8/8/2025
+1126,Belt 965,Belt,45,51,WH-SBY-2,11,IndoSpare,97.65,8.89,8/8/2025
+1127,Belt 235,Belt,52,51,WH-BDG-3,11,GarudaParts,51.83,4.62,8/18/2025
+1128,Filter 758,Filter,41,37,WH-BDG-3,12,GarudaParts,43.71,11.18,8/26/2025
+1129,Oil 528,Oil,72,19,WH-SBY-2,7,AstraParts,17.39,4.84,8/17/2025
+1130,Tires 226,Tires,78,51,WH-BDG-3,3,NusantaraAuto,82.05,13.93,8/20/2025
+1131,Coolant 260,Coolant,25,25,WH-BDG-3,8,IndoSpare,107.63,17.56,8/20/2025
+1132,Filter 738,Filter,36,25,WH-SBY-2,2,IndoSpare,135.34,7.94,8/6/2025
+1133,Brake 274,Brake,60,30,WH-BDG-3,12,IndoSpare,126.99,15.19,8/18/2025
+1134,Brake 680,Brake,29,31,WH-JKT-1,13,GarudaParts,118.89,10.86,8/28/2025
+1135,Brake 301,Brake,52,17,WH-JKT-1,11,MajuJaya,144.96,10.1,8/21/2025
+1136,Filter 349,Filter,34,14,WH-BDG-3,3,AstraParts,146.15,1.65,8/21/2025
+1137,Belt 282,Belt,40,54,WH-SBY-2,7,GarudaParts,38.09,18.17,8/27/2025
+1138,Brake 640,Brake,56,17,WH-SBY-2,5,IndoSpare,95.79,5.5,8/7/2025
+1139,Filter 219,Filter,68,21,WH-SBY-2,10,AstraParts,66.58,14.23,8/24/2025
+1140,Spark Plug 583,Spark Plug,46,35,WH-JKT-1,6,NusantaraAuto,79.79,8.21,8/19/2025
+1141,Belt 425,Belt,45,19,WH-BDG-3,12,IndoSpare,50.67,9.64,8/5/2025
+1142,Tires 241,Tires,35,32,WH-BDG-3,13,NusantaraAuto,62.92,2.02,8/23/2025
+1143,Battery 772,Battery,83,35,WH-BDG-3,2,IndoSpare,131.58,12.04,8/12/2025
+1144,Battery 833,Battery,89,53,WH-SBY-2,8,GarudaParts,124.38,6.81,8/18/2025
+1145,Oil 783,Oil,46,19,WH-BDG-3,13,AstraParts,53.21,6.54,8/2/2025
+1146,Filter 126,Filter,31,39,WH-JKT-1,14,NusantaraAuto,85.97,9.96,8/22/2025
+1147,Battery 287,Battery,40,37,WH-JKT-1,8,IndoSpare,79.22,9.17,8/6/2025
+1148,Belt 684,Belt,26,49,WH-BDG-3,4,GarudaParts,113.02,6.61,8/9/2025
+1149,Brake 749,Brake,36,55,WH-BDG-3,8,GarudaParts,33.58,13.01,8/29/2025
+1150,Tires 995,Tires,30,60,WH-JKT-1,7,GarudaParts,86.23,3.31,8/22/2025
+1151,Spark Plug 915,Spark Plug,43,53,WH-SBY-2,4,MajuJaya,25.93,16.74,8/28/2025
+1152,Battery 172,Battery,48,37,WH-SBY-2,3,MajuJaya,60.91,1.6,8/8/2025
+1153,Battery 395,Battery,30,16,WH-JKT-1,11,GarudaParts,112.69,11.59,8/22/2025
+1154,Coolant 665,Coolant,33,11,WH-SBY-2,13,NusantaraAuto,131.43,13.4,8/10/2025
+1155,Battery 970,Battery,56,48,WH-SBY-2,6,IndoSpare,129.59,16.03,8/3/2025
+1156,Belt 295,Belt,74,31,WH-BDG-3,14,GarudaParts,126.65,8.62,8/28/2025
+1157,Spark Plug 142,Spark Plug,75,58,WH-JKT-1,10,IndoSpare,14.44,9.23,8/1/2025
+1158,Oil 894,Oil,61,51,WH-JKT-1,5,IndoSpare,146.5,11.46,8/12/2025
+1159,Brake 283,Brake,40,39,WH-BDG-3,4,NusantaraAuto,19.39,16.39,8/24/2025
+1160,Brake 120,Brake,64,51,WH-BDG-3,9,MajuJaya,135.5,12.17,8/4/2025
+1161,Battery 371,Battery,46,17,WH-SBY-2,4,NusantaraAuto,126.29,13.47,8/28/2025
+1162,Spark Plug 748,Spark Plug,89,59,WH-JKT-1,4,GarudaParts,75.2,12.11,8/29/2025
+1163,Brake 258,Brake,90,10,WH-SBY-2,3,IndoSpare,61.05,1.77,8/8/2025
+1164,Belt 792,Belt,33,40,WH-JKT-1,3,AstraParts,26.45,0.66,8/18/2025
+1165,Coolant 490,Coolant,30,42,WH-BDG-3,11,GarudaParts,21.52,0.74,8/10/2025
+1166,Spark Plug 663,Spark Plug,31,50,WH-JKT-1,4,GarudaParts,46.38,18.37,8/9/2025
+1167,Tires 915,Tires,99,11,WH-SBY-2,11,MajuJaya,6.45,12.41,8/30/2025
+1168,Spark Plug 184,Spark Plug,74,32,WH-SBY-2,5,GarudaParts,148.73,8.08,8/12/2025
+1169,Spark Plug 143,Spark Plug,37,11,WH-BDG-3,5,MajuJaya,90.9,7.71,8/12/2025
+1170,Coolant 515,Coolant,59,58,WH-BDG-3,14,GarudaParts,37.17,10.22,8/26/2025
+1171,Brake 503,Brake,74,40,WH-BDG-3,7,GarudaParts,54.19,7.44,8/10/2025
+1172,Tires 684,Tires,48,53,WH-BDG-3,13,AstraParts,26.26,17.03,8/11/2025
+1173,Coolant 305,Coolant,19,34,WH-BDG-3,13,AstraParts,63.83,9.79,8/11/2025
+1174,Tires 149,Tires,75,28,WH-BDG-3,7,MajuJaya,114.91,5.51,8/29/2025
+1175,Filter 234,Filter,40,16,WH-JKT-1,8,AstraParts,110.28,11.8,8/11/2025
+1176,Coolant 883,Coolant,35,40,WH-SBY-2,4,IndoSpare,91.57,8.21,8/13/2025
+1177,Filter 109,Filter,31,60,WH-BDG-3,9,GarudaParts,100.91,3.49,8/9/2025
+1178,Oil 160,Oil,34,48,WH-SBY-2,3,MajuJaya,31.46,16.5,8/6/2025
+1179,Belt 525,Belt,22,57,WH-SBY-2,5,NusantaraAuto,117.12,14.47,8/24/2025
+1180,Tires 839,Tires,45,21,WH-SBY-2,11,IndoSpare,121.13,12.74,8/18/2025
+1181,Tires 686,Tires,73,18,WH-BDG-3,12,NusantaraAuto,101.99,15.13,8/26/2025
+1182,Coolant 723,Coolant,13,26,WH-SBY-2,13,NusantaraAuto,134.81,7.02,8/9/2025
+1183,Spark Plug 102,Spark Plug,80,35,WH-BDG-3,3,AstraParts,39.32,2.04,8/18/2025
+1184,Tires 442,Tires,62,51,WH-BDG-3,13,AstraParts,12.25,18.86,8/7/2025
+1185,Tires 302,Tires,97,60,WH-JKT-1,8,NusantaraAuto,133.09,5.21,8/9/2025
+1186,Tires 658,Tires,46,58,WH-JKT-1,4,MajuJaya,85.94,3.02,8/29/2025
+1187,Filter 813,Filter,105,33,WH-BDG-3,5,NusantaraAuto,128.67,4.59,8/29/2025
+1188,Oil 386,Oil,57,38,WH-SBY-2,13,NusantaraAuto,47.61,2.05,8/22/2025
+1189,Filter 695,Filter,34,18,WH-BDG-3,4,GarudaParts,86.98,18.88,8/2/2025
+1190,Brake 128,Brake,28,14,WH-SBY-2,4,MajuJaya,112.48,7.62,8/8/2025
+1191,Coolant 143,Coolant,24,42,WH-SBY-2,4,GarudaParts,26.42,17.5,8/19/2025
+1192,Belt 387,Belt,57,28,WH-BDG-3,5,GarudaParts,58.55,7.07,8/2/2025
+1193,Filter 188,Filter,55,49,WH-BDG-3,12,MajuJaya,60.65,13.79,8/28/2025
+1194,Filter 170,Filter,53,19,WH-JKT-1,12,NusantaraAuto,65.95,11.45,8/1/2025
+1195,Tires 146,Tires,49,20,WH-SBY-2,13,AstraParts,146.72,0.68,8/20/2025
+1196,Coolant 651,Coolant,38,33,WH-JKT-1,4,AstraParts,61.94,5.2,8/12/2025
+1197,Tires 281,Tires,55,41,WH-SBY-2,14,NusantaraAuto,37.34,17.62,8/15/2025
+1198,Oil 711,Oil,76,16,WH-SBY-2,5,GarudaParts,141.04,3.16,8/21/2025
+1199,Battery 258,Battery,65,40,WH-SBY-2,2,IndoSpare,141.51,12.38,8/1/2025
