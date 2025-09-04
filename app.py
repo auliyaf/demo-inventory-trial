@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """
 RAG Inventory Chatbot - Complete Implementation with Anti-Hallucination (FIXED)
 Auto-loads API key and shows source data to prevent hallucination
@@ -27,6 +26,36 @@ try:
 except ImportError:
     GROQ_AVAILABLE = False
 
+def get_groq_api_key():
+    """Get Groq API key from Streamlit secrets or return empty string"""
+    try:
+        # For Streamlit Cloud deployment
+        if hasattr(st, 'secrets') and 'groq' in st.secrets:
+            return st.secrets["groq"]["api_key"]
+    except:
+        pass
+    return ""
+
+# Then replace your API key section in the sidebar with:
+if GROQ_AVAILABLE:
+    # Try to get API key from secrets first
+    secret_api_key = get_groq_api_key()
+    
+    if secret_api_key:
+        api_key = secret_api_key
+        st.success("API Key loaded from secrets")
+    else:
+        # Manual input as fallback
+        api_key = st.text_input("GROQ API Key", value="", type="password", 
+                               placeholder="gsk_...")
+        if api_key:
+            st.success("API Key loaded")
+        else:
+            st.warning("Enter your Groq API key to use the chatbot")
+else:
+    st.error("Groq package not installed")
+    api_key = None
+    
 # Page configuration
 st.set_page_config(
     page_title="RAG Inventory Chatbot", 
@@ -96,11 +125,11 @@ if "messages" not in st.session_state:
 with st.sidebar:
     st.header("⚙️ Configuration")
     
-    # API Configuration - Auto-fill with provided key
+    # API Configuration - Modified for deployment
     if GROQ_AVAILABLE:
         default_api_key = "your-groq-api"
         api_key = st.text_input("🔑 GROQ API Key", value=default_api_key, type="password", 
-                               placeholder="gsk_...")
+                            placeholder="gsk_...")
         if api_key:
             st.success("✅ API Key loaded")
         else:
@@ -152,6 +181,17 @@ with st.sidebar:
         gen_rows = st.number_input("Number of items", min_value=50, max_value=500, value=100, step=50)
         gen_seed = st.number_input("Random seed", min_value=0, max_value=9999, value=42, step=1)
         generate_btn = st.button("Generate Similar Dataset", use_container_width=True)
+
+# Check if running on Streamlit Cloud
+def get_groq_api_key():
+    """Get Groq API key from secrets or environment"""
+    try:
+        # Try Streamlit secrets first (for deployment)
+        return st.secrets["groq"]["api_key"]
+    except:
+        # Fallback to environment variable (for local development)
+        return os.environ.get("GROQ_API_KEY", "")
+
 
 def create_realistic_inventory(n_items=100, seed=42):
     """Generate realistic synthetic inventory data similar to user's CSV structure"""
